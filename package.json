@@ -18,15 +18,15 @@
     "animate.css": "^4.1.1",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
-    "contentful": "^11.12.10",
+    "contentful": "^11.12.11",
     "dayjs": "^1.11.23",
-    "marked": "^18.4.2",
+    "marked": "^18.4.4",
     "sleep-promise": "^9.1.0",
     "vue3-scroll-spy": "^1.0.8"
   },
   "devDependencies": {
     "@nuxt/eslint-config": "^1.17.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
     "dotenv": "^18.0.10",
@@ -41,8 +41,8 @@
     "serve": "^14.2.8",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1",
-    "vue-tsc": "^3.4.1"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6",
+    "vue-tsc": "^3.4.4"
   }
 }
